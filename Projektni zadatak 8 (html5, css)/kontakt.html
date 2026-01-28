@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="hr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kontakt stranica">
+    <meta name="author" content="Nika Ljubičić">
+    <title>Kontakt — Student Travel Journal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="banner small-banner">
+            <h1>Kontakt</h1>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Početna</a></li>
+                <li><a href="novosti.html">Novosti</a></li>
+                <li><a href="kontakt.html">Kontakt</a></li>
+                <li><a href="#">O nama</a></li>
+                <li><a href="galerija.html">Galerija</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <main class="article-container">
+
+        <h2>Kontakt forma</h2>
+
+        <div class="map-container">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2781.8898854330856!2d15.981919676553!3d45.815010571079965!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4765d6fae612d7d9%3A0x9d1b077d5f6a2c0!2sZagreb!5e0!3m2!1shr!2shr!4v1700000000000"
+                width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy">
+        </iframe>
+        </div>
+
+        <form class="contact-form">
+
+            <label for="ime">Ime *</label>
+            <input type="text" id="ime" name="ime" required placeholder="Unesite ime">
+
+            <label for="prezime">Prezime *</label>
+            <input type="text" id="prezime" name="prezime" required placeholder="Unesite prezime">
+
+            <label for="email">Email *</label>
+            <input type="email" id="email" name="email" required placeholder="ime@domena.com" pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$">
+
+            <label for="drzava">Država</label>
+            <select id="drzava" name="drzava">
+            <option value="">Odaberite državu</option>
+            <option value="hrvatska">Hrvatska</option>
+            <option value="slovenija">Slovenija</option>
+            <option value="srbija">Srbija</option>
+            <option value="bih">Bosna i Hercegovina</option>
+            <option value="ostalo">Ostalo</option>
+        </select>
+
+            <label for="opis">Poruka</label>
+            <textarea id="opis" name="opis" rows="5" placeholder="Vaša poruka..."></textarea>
+
+            <button type="submit">Pošalji</button>
+
+        </form>
+
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>Copyright © 2025 Student Travel Journal</p>
+            <div class="social-links">
+                <a href="#"><img src="images/instagram.png" alt="Instagram"></a>
+                <a href="#"><img src="images/facebook.png" alt="Facebook"></a>
+                <a href="https://github.com/NikaLjubicic/Projektni-zadatak-HTML-CSS" target="_blank">
+                    <img src="images/github.png" alt="GitHub">
+                </a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
